@@ -1,0 +1,5 @@
+sample-id	group	treatment	time	replicate	notes
+sample_1	group_a	treatment_a	T1	1	
+sample_2	group_a	treatment_a	T1	2	
+sample_3	group_b	treatment_b	T1	1	
+

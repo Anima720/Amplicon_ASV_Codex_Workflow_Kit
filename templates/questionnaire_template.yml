@@ -1,0 +1,53 @@
+project:
+  name:
+  data_owner:
+  fastq_folder:
+  output_folder:
+  allow_copy_to_linux_filesystem: true
+  protected_paths: []
+
+amplicon:
+  marker: 16S
+  region:
+  expected_amplicon_length:
+  organism_scope:
+  sequencing_platform:
+  read_chemistry:
+
+primers:
+  primers_still_present: unknown
+  forward_primer_5_to_3:
+  reverse_primer_5_to_3:
+  adapters_still_present: unknown
+  already_trimmed: unknown
+  trimming_notes:
+
+fastq:
+  demultiplexed_by_sample: unknown
+  layout: unknown
+  paired_naming_pattern:
+  extension:
+  phred_encoding: phred33
+  expected_sample_count:
+
+sample_design:
+  sample_id_pattern:
+  grouping_variables: []
+  biological_replicates:
+  technical_replicates: false
+  exclude_samples: []
+
+goals:
+  asv_table: true
+  taxonomy: false
+  taxonomy_database:
+  phylogenetic_tree: false
+  diversity_analysis: false
+  otu_97_table: false
+
+runtime:
+  max_threads:
+  max_runtime:
+  pause_after_demux_qzv: true
+  let_codex_choose_dada2_parameters: false
+
